@@ -58,33 +58,34 @@ export const Button = styled.button`
     width: 100%;
     height: 100%;
     display: flex;
-    align-items: flex-end;
+    align-items: center;
 
     > .minimize-icon {
       height: 1px;
       background-color: white;
-      width: 100%;
+      width: 80%;
     }
   }
   .maximize-icon-wrapper {
     width: 100%;
     height: 100%;
     display: flex;
-    align-items: flex-end;
+    align-items: center;
     justify-content: center;
 
     > .maximize-icon {
-      width: 80%;
-      height: 80%;
+      width: 70%;
+      height: 70%;
       border: 1px solid white;
+      border-radius: 2px;
     }
   }
   .close-icon-wrapper {
     width: 0%;
     height: 100%;
     display: flex;
-    justify-content: center;
-    align-items: center;
+    /* justify-content: center;
+    align-items: center; */
     position: relative;
     top: 0px;
     left: 0px;
@@ -93,7 +94,7 @@ export const Button = styled.button`
     > .close-icon, .close-icon-2 {
       position: absolute;
       width: 1px;
-      height: 100%;
+      height: 90%;
       background-color: white;
       top: 0;
       left: 50%;
