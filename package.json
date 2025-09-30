@@ -1,0 +1,41 @@
+{
+  "name": "access_gate",
+  "version": "1.0.0",
+  "main": "src/main.ts",
+  "scripts": {
+    "dev:renderer": "vite",
+    "dev:main": "electron .",
+    "dev": "concurrently \"npm:dev:renderer\" \"npm:dev:main\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/somave/ACCESS_GATE.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/somave/ACCESS_GATE/issues"
+  },
+  "homepage": "https://github.com/somave/ACCESS_GATE#readme",
+  "description": "",
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.0.4",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-router-dom": "^7.9.3",
+    "styled-components": "^6.1.19",
+    "styled-normalize": "^8.1.1",
+    "typescript": "^5.9.2",
+    "vite": "^7.1.7"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.15",
+    "@types/react-dom": "^19.1.9",
+    "@types/styled-components": "^5.1.34",
+    "concurrently": "^9.2.1",
+    "electron": "^38.2.0",
+    "tsx": "^4.20.6"
+  }
+}
